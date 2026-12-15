@@ -173,12 +173,12 @@ Automated blog platform powered by GPT — content creation for non-technical us
 ## 📊 GitHub Pulse
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abdullahi-design&show_icons=true&count_private=true&hide_border=true&title_color=F7971E&icon_color=FF512F&text_color=c9d1d9&bg_color=0d1117" alt="stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abdullahi-design&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&title_color=F7971E&icon_color=FF512F&text_color=c9d1d9&bg_color=0d1117" alt="stats"/>
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Abdullahi-design&hide_border=true&background=0d1117&stroke=F7971E&ring=FF512F&fire=FFD200&currStreakLabel=F7971E&sideLabels=c9d1d9&dates=8b949e" alt="streak"/>
 </p>
 
 <p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullahi-design&layout=compact&hide_border=true&langs_count=10&title_color=F7971E&text_color=c9d1d9&bg_color=0d1117" alt="top langs"/>
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullahi-design&layout=compact&hide=css,html,ejs,dockerfile,cypher,shell&hide_border=true&langs_count=10&title_color=F7971E&text_color=c9d1d9&bg_color=0d1117" alt="top langs"/>
 </p>
 
 ---
