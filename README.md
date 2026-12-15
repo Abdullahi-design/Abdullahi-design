@@ -1,12 +1,12 @@
 <!-- ================= HERO (custom 3D render) ================= -->
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Abdullahi-design/Abdullahi-design/main/assets/hero.png" alt="Abdullahi Sani Mohammed — Software Engineer · Full-Stack · AI · Cloud"/>
+  <img width="100%" src="https://raw.githubusercontent.com/Abdullahi-design/Abdullahi-design/main/assets/hero-v2.png" alt="Abdullahi Sani Mohammed — Software Engineer · Full-Stack · AI · Cloud"/>
 </p>
 
 <!-- ================= TYPING TAGLINE ================= -->
 <p align="center">
   <a href="https://github.com/Abdullahi-design">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=F7971E&center=true&vCenter=true&width=720&lines=I+am+the+exception+to+the+rule.;On+a+mission+to+change+how+the+world+sees+software.;6%2B+years+shipping+products+people+actually+use.;Full-Stack+%7C+AI+Engineering+%7C+Cloud-Native" alt="typing tagline"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=F7971E&center=true&vCenter=true&width=860&lines=I+am+the+exception+to+the+rule%2C+the+saying+that+doesn%27t+apply.;On+a+mission+to+change+how+the+world+sees+software.;6%2B+years+shipping+products+people+actually+use.;Full-Stack+%7C+AI+Engineering+%7C+Cloud-Native" alt="typing tagline"/>
   </a>
 </p>
 
