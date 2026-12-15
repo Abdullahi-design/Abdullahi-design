@@ -181,14 +181,6 @@ Automated blog platform powered by GPT — content creation for non-technical us
   <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdullahi-design&layout=compact&hide_border=true&langs_count=10&title_color=F7971E&text_color=c9d1d9&bg_color=0d1117" alt="top langs"/>
 </p>
 
-<p align="center">
-  <img width="92%" src="https://github-profile-trophy.vercel.app/?username=Abdullahi-design&theme=onedark&no-frame=true&column=7&margin-w=8&title_color=F7971E" alt="trophies"/>
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abdullahi-design&bg_color=0d1117&color=F7971E&line=FF512F&point=FFD200&area=true&hide_border=true" alt="activity graph"/>
-</p>
-
 ---
 
 ## 🤝 Let's Build
