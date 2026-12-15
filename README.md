@@ -1,7 +1,7 @@
-<!-- ================= HEADER ================= -->
-<a href="https://github.com/Abdullahi-design">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF512F,50:F7971E,100:FFD200&height=240&section=header&text=Abdullahi%20Sani%20Mohammed&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%20%E2%80%A2%20Cloud&descAlignY=58&descSize=18" alt="header"/>
-</a>
+<!-- ================= HERO (custom 3D render) ================= -->
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Abdullahi-design/Abdullahi-design/main/assets/hero.png" alt="Abdullahi Sani Mohammed — Software Engineer · Full-Stack · AI · Cloud"/>
+</p>
 
 <!-- ================= TYPING TAGLINE ================= -->
 <p align="center">
